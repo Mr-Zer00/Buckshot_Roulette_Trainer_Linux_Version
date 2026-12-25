@@ -1,1 +1,56 @@
-# Buckshot_Roulette_Trainer_Linux_Version
+# CoreTune Linux Installer — Buckshot Roulette (Steam / Godot 4)
+
+An unofficial helper script that installs the **CoreTune** trainer for
+*Buckshot Roulette* (Steam version) on Linux, by applying the same PCK patch
+that the official Windows installer performs.
+
+## Credits
+
+CoreTune — the trainer itself and all of its game-side code — was created by
+**Malifedov**.
+
+- Original project: https://github.com/Malifedov/CoreTune-BuckshotRoulette
+
+This repository only ports the **installation step** to Linux. It is not
+affiliated with or endorsed by the original author. If you enjoy the trainer,
+please support the original project.
+
+## Requirements
+
+- A Linux system (tested on Debian 13 / KDE Plasma)
+- The **Windows build** of Buckshot Roulette installed through Steam/Proton
+  (the game folder must contain `Buckshot Roulette.exe`)
+- `python3` and `git` (the script offers to install them if missing)
+
+## Usage
+
+```bash
+chmod +x coretune.sh
+
+# Install (auto-detects the game folder)
+./coretune.sh
+
+# Remove the mod and restore the original executable
+./coretune.sh uninstall
+
+# Specify the game folder manually
+./coretune.sh --target "/path/to/Buckshot Roulette/Buckshot Roulette_windows"
+```
+
+## How it works
+
+The script checks dependencies, downloads the CoreTune files, locates the game
+(scanning known Steam libraries, including entries in `libraryfolders.vdf` and
+Flatpak Steam), and patches the Godot PCK embedded in the executable. A `.bak`
+backup is created on first run.
+
+## Safety
+
+If anything goes wrong, restore the backup with `./coretune.sh uninstall`, or
+use **Steam → right-click the game → Properties → Installed Files → Verify
+integrity of game files** to re-download the original executable.
+
+## Disclaimer
+
+Use at your own risk. Trainers provide an unfair advantage in multiplayer and
+may lead to bans; this is intended for single-player use.
