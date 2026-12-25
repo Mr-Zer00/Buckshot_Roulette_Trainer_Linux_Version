@@ -6,14 +6,21 @@ that the official Windows installer performs.
 
 ## Credits
 
-CoreTune — the trainer itself and all of its game-side code — was created by
-**Malifedov**.
+**CoreTune** — the trainer itself, its GDScript/C# code, and all in-game
+features — was created by **malifedov**. All credit for the trainer belongs to
+the author. Please support the original project.
 
-- Original project: https://github.com/Malifedov/CoreTune-BuckshotRoulette
+- Project: https://github.com/Malifedov/CoreTune-BuckshotRoulette
+- Nexus Mods: https://www.nexusmods.com/profile/Malifedov
+- Boosty: https://boosty.to/malifedov
 
-This repository only ports the **installation step** to Linux. It is not
-affiliated with or endorsed by the original author. If you enjoy the trainer,
-please support the original project.
+*Buckshot Roulette* is a game by **Mike Klubnika** and **CRITICAL REFLEX**;
+all rights to the game belong to them.
+
+This repository provides **only an unofficial Linux installer script**. It is
+not affiliated with or endorsed by the parties above, and it does not
+redistribute the trainer's files — they are downloaded from the official
+repository at install time.
 
 ## Requirements
 
